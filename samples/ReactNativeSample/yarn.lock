@@ -1771,10 +1771,10 @@
   resolved "https://registry.yarnpkg.com/@react-native-community/eslint-plugin/-/eslint-plugin-1.1.0.tgz#e42b1bef12d2415411519fd528e64b593b1363dc"
   integrity sha512-W/J0fNYVO01tioHjvYWQ9m6RgndVtbElzYozBq1ZPrHO/iCzlqoySHl4gO/fpCl9QEFjvJfjPgtPMTMlsoq5DQ==
 
-"@react-native-picker/picker@2.4.0":
-  version "2.4.0"
-  resolved "https://registry.yarnpkg.com/@react-native-picker/picker/-/picker-2.4.0.tgz#7ca2e01a3bdf854ee01ca752762ffa73c0e83313"
-  integrity sha512-duGZc3a8Qa21YPrA4U3oR9NAUzBA66FTjubGK2CodA6rNjiwN+xC32hOZ5unkf4qD3DqLWeoPjg3fYf54bVMjA==
+"@react-native-picker/picker@2.13.4":
+  version "2.13.4"
+  resolved "https://registry.yarnpkg.com/@react-native-picker/picker/-/picker-2.13.4.tgz#68f79af1d82f7a6d569122c3b4814561b16f1170"
+  integrity sha512-728Gj1k+Yc36kImrMQtYABAIL3n7wgKTK/E0fl9WYEoS3+w+TBiEcZuR8mtIrYy4iQ/adAdiCtX9v2Bf4JFAhg==
 
 "@react-native/assets@1.0.0":
   version "1.0.0"
